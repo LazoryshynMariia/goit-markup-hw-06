@@ -304,16 +304,21 @@ button {
     display: flex;
     flex-direction: column;
     gap: 24px;
-    margin-bottom: 48px;
  }
 
  .menu-contacts-link {
+    font-style: normal;
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #434455;
     transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+ }
+
+ .menu-nav-link.current,
+ .menu-contacts-link.current {
+     color: #404bbf;
  }
 
  .menu-nav-link:hover,
@@ -810,6 +815,14 @@ button {
         line-height: 1.2;
     }
 }
+
+.advantag-item-text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
 /* #endregion */
 
 /* #region section 2 */
@@ -1129,7 +1142,11 @@ button {
     letter-spacing: 0.04em;
     color: #fff;
 }
-
+@media only screen and (min-width: 768px) {
+    .footer-form-input {
+        width: 264px;
+    }
+}
 .footer-form-input::placeholder {
     color: #fff;
 }
